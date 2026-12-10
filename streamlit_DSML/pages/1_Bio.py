@@ -67,5 +67,10 @@ st.markdown("### Fun facts")
 for i, f in enumerate(FUN_FACTS, start=1):
     st.write(f"- {f}")
 
+st.subheader("Skills")
+
+for skill in SKILLS:
+    st.markdown(f"- {skill}")
+
 st.divider()
 st.caption("Edit `pages/1_Bio.py` to customize this page.")
