@@ -16,13 +16,13 @@ FUN_FACTS = [
     "I love reading horror books and love halloween 🎃📚 ", 
     "I love to play video games when I have the time 🎮",
     "I would want to travel the world 🗺️ ",
-
+]
 SKILLS = [ 
 "R program",
 "Java",
 "Python",
 ]
-]
+
 
 PHOTO_PATH = "patrick-star-funny-.jpg"  # Put a file in repo root or set a URL
 
