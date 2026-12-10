@@ -33,3 +33,8 @@ fig.add_trace(go.Pie(values=platforms.values, labels=platforms.index, name='Pie 
 fig.update_layout(height=800, width=800, title_text="Nintendo Game Ratings")
 
 st.plotly_chart(fig, use_container_width=True)
+
+#writing comments under the graphs
+st.write("Bar Chart: We are focusing on the missing ratings in the data that was collected cause you can see that there was a lot of ratings missing. It shows the crtic score and the user score in the bar graph.")
+st.write("Scatter Plot: It also shows the critic rating and the users rating.")
+st.write("Pie Chart: In this pie chart you see the different colors of the consoles that were used for these games.")
